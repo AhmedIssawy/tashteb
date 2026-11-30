@@ -22,6 +22,15 @@ Production build: `npm run build && npm start`.
 - `/services` — Services
 - `/contact` — Contact
 
+## Deploy to Vercel
+
+Import `https://github.com/AhmedIssawy/tashteb` in Vercel. It is detected as a Next.js app with no
+environment variables or build overrides required. Node 20.9+ is declared in `package.json`;
+Vercel's default Node 22/24 also works. All pages are statically prerendered.
+
+Note: the contact form is presentational only — it has no submission backend. Connect it to a
+form service or API route before treating it as a live lead channel.
+
 ## Language switch
 
 The **AR / EN** buttons in the header switch the whole site between English and Arabic, set
