@@ -1,0 +1,23 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+*.log
+.DS_Store
+.tmp
+
+# Source photographs are kept locally but excluded from the repository.
+# The site uses the optimized WebP copies in public/media.
+/*.jpg
+/*.jpeg
+/*.png
+/*.webp
+/*.heic
+/*.heif
+/*.pdf
+/*.rar
+/*.zip
+/*.mp4
+/public/stitch-hosted/
+stitch-hosted-urls.txt
